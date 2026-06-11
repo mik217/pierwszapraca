@@ -1,0 +1,24 @@
+[data-testid="stAppViewContainer"] {
+    background-color: #0e1117;
+    background-image: radial-gradient(#333333 2px, transparent 2px);
+    background-size: 30px 30px;
+}
+
+.ascii-art {
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    color: #4CAF50;
+    font-size: 18px;
+    font-weight: bold;
+    white-space: pre;
+    margin-bottom: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff !important;
+}
+
+div[data-testid="stText"] {
+    text-align: center;
+}
